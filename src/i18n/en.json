@@ -1,0 +1,29 @@
+{
+  "app": { "name": "Omniverse AI", "tagline": "Privacy-first AI workspace" },
+  "nav": {
+    "home": "Home", "chat": "AI Chat", "translate": "Translation", "browser": "Secure Browser",
+    "profiles": "Profiles", "search": "Search", "markets": "Markets", "leaderboard": "AI Leaderboards",
+    "tools": "Tools", "settings": "Settings", "privacy": "Privacy & Security"
+  },
+  "common": {
+    "save": "Save", "cancel": "Cancel", "delete": "Delete", "edit": "Edit", "add": "Add",
+    "search": "Search", "refresh": "Refresh", "export": "Export", "import": "Import",
+    "loading": "Loading…", "close": "Close", "test": "Test", "copy": "Copy", "copied": "Copied!",
+    "offline": "Offline", "online": "Online", "new": "New", "send": "Send", "back": "Back",
+    "noData": "No data yet", "error": "Something went wrong", "confirm": "Are you sure?"
+  },
+  "chat": {
+    "placeholder": "Message Omniverse AI…",
+    "newChat": "New chat",
+    "noConnection": "No AI connection yet. Add one in Settings → API Connections to start chatting.",
+    "selectModel": "Select model",
+    "systemPrompt": "System prompt",
+    "temperature": "Temperature",
+    "maxTokens": "Max tokens"
+  },
+  "translate": { "placeholder": "Type or paste text…", "auto": "Auto-detect" },
+  "settings": { "title": "Settings", "apiConnections": "API Connections", "appearance": "Appearance", "language": "Language" },
+  "privacy": { "title": "Privacy & Security", "disclaimer": "Privacy features reduce tracking but cannot guarantee anonymity." },
+  "markets": { "title": "Markets", "disclaimer": "Market data is for information only — not investment advice." },
+  "leaderboard": { "title": "AI Leaderboards", "disclaimer": "Official benchmark results only. Always verify at the source." }
+}
