@@ -29,6 +29,17 @@ Outputs in `src-tauri/target/release/bundle/`:
 - macOS: `.dmg` / `.app`
 - Linux: `.deb` / `.AppImage`
 
+## crates.io mirror (slow/blocked network, e.g. Iran)
+
+If `tauri:build` fails with `failed to load source for dependency` / `download of config.json failed` / `transfer too slow`, your network cannot reach crates.io. Use a mirror:
+
+1. Copy `src-tauri/.cargo/config.toml.example` to:
+   - Windows: `%USERPROFILE%\.cargo\config.toml`
+   - macOS/Linux: `~/.cargo/config.toml`
+2. Re-run `npm run tauri:build`.
+
+To go back to the official registry, delete that file.
+
 ## Optional: Ollama (offline AI)
 
 ```bash
