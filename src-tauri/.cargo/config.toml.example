@@ -3,15 +3,17 @@
 #                       ~/.cargo/config.toml             (macOS/Linux)
 # Then rebuild. To use the official registry again, just delete that file.
 
+# Primary: USTC mirror (full, up-to-date crates.io mirror)
 [source.crates-io]
-replace-with = "rsproxy-sparse"
+replace-with = "ustc-sparse"
 
-[source.rsproxy-sparse]
-registry = "sparse+https://rsproxy.cn/crates.io-index/"
+[source.ustc-sparse]
+registry = "sparse+https://mirrors.ustc.edu.cn/crates.io-index/"
 
-# Fallback mirror (USTC) — uncomment the block below and comment out rsproxy if needed:
+# Fallback: rsproxy (may lag behind crates.io — if you get
+# "no matching package named ..." errors, use USTC above instead)
 # [source.crates-io]
-# replace-with = "ustc-sparse"
+# replace-with = "rsproxy-sparse"
 #
-# [source.ustc-sparse]
-# registry = "sparse+https://mirrors.ustc.edu.cn/crates.io-index/"
+# [source.rsproxy-sparse]
+# registry = "sparse+https://rsproxy.cn/crates.io-index/"
