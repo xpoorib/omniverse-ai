@@ -33,8 +33,8 @@
     "category": "Utility",
     "shortDescription": "Privacy-first AI workspace & secure browsing suite",
     "longDescription": "Omniverse AI combines universal AI chat, offline translation, secure browsing, browser profiles, private search, live markets, official AI leaderboards, and extensible tools — with zero telemetry.",
-    "windows": { "nsis": { "installMode": "CurrentUser" } },
+    "windows": { "nsis": { "installMode": "currentUser" } },
     "macOS": { "minimumSystemVersion": "10.13" },
-    "linux": { "deb": {}, "appImage": {} }
+    "linux": { "deb": {}, "appimage": {} }
   }
 }
